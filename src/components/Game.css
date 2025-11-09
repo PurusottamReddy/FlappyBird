@@ -1,0 +1,124 @@
+
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+      'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+      sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  .game-container {
+    width: 100%;
+    height: 100%;
+    background-color: #000020;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .game-area {
+    position: relative;
+    background-color: #000020;
+    overflow: hidden;
+  }
+  
+  .bird {
+    position: absolute;
+    width: 50px; /* Adjust as needed */
+    height: 50px; /* Adjust as needed */
+    left: 50px;
+    background-image: url('../../public/bird.gif');
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: transform 0.2s ease-out;
+    z-index: 10;
+  }
+  
+  .obstacle-group {
+      position: absolute;
+      width: 50px;
+      height: 100%;
+  }
+
+  .obstacle {
+    position: absolute;
+    width: 100%;
+    background-color: #00ff00;
+  }
+
+  .top-obstacle {
+      top: 0;
+  }
+
+  .bottom-obstacle {
+      bottom: 0;
+  }
+  
+  .score {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 0 0 10px #ffffff, 0 0 20px #ffffff, 0 0 30px #ffffff;
+    z-index: 100;
+  }
+  
+  .start-menu {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    z-index: 200;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 10px;
+    border: 2px solid #00ff00;
+    box-shadow: 0 0 20px #00ff00;
+  }
+  
+  .start-menu h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ff00, 0 0 20px #00ff00, 0 0 30px #00ff00;
+  }
+  
+  .start-menu p {
+    font-size: 30px;
+    text-shadow: 0 0 5px #ffffff, 0 0 10px #ffffff;
+  }
+
+  .cloud {
+    position: absolute;
+    background: white;
+    border-radius: 20px;
+    opacity: 0.8;
+    z-index: 1;
+  }
+  
+  .cloud::before, .cloud::after {
+      content: '';
+      position: absolute;
+      background: white;
+      border-radius: 50%;
+  }
+
+  .cloud::before {
+      width: 60%;
+      height: 120%;
+      top: -60%;
+      left: 20%;
+  }
+
+  .cloud::after {
+    width: 80%;
+    height: 160%;
+    top: -40%;
+    right: 10%;
+  }
+  
